@@ -4,6 +4,32 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+### Runtime / Logs ###
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+### Local Environment / Secrets ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+### Test / Coverage ###
+coverage/
+jacoco.exec
+.surefire-*
+
+### OS temp files ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
 ### STS ###
 .apt_generated
 .classpath
